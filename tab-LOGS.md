@@ -1,0 +1,1 @@
+Shows problems encountered while app is running, hopefully it's empty. ;)
